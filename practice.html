@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Premium Feedback</title>
+
+<link rel="stylesheet" href="practice.css">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+</head>
+
+<body>
+
+<div class="feedback-container">
+
+    <!-- LEFT SIDE -->
+    <div class="feedback-left">
+        <h1>LET’S CONNECT</h1>
+        <p>Your feedback helps us improve and deliver a better experience.</p>
+
+        <div class="contact">
+            <p>📍 Karachi, Pakistan</p>
+            <p>📞 +92 300 1234567</p>
+            <p>✉ support@historyworld.com</p>
+        </div>
+    </div>
+
+
+    <!-- RIGHT SIDE -->
+    <div class="feedback-right">
+
+        <h2>Service Feedback</h2>
+        <p class="sub">Rate your experience</p>
+
+        <form onsubmit="showModal(); return false;">
+
+            <!-- STAR RATING -->
+            <div class="rating">
+                <input type="radio" name="star" id="star5"><label for="star5">★</label>
+                <input type="radio" name="star" id="star4"><label for="star4">★</label>
+                <input type="radio" name="star" id="star3"><label for="star3">★</label>
+                <input type="radio" name="star" id="star2"><label for="star2">★</label>
+                <input type="radio" name="star" id="star1"><label for="star1">★</label>
+            </div>
+
+            <input type="text" placeholder="Your Name" required>
+            <input type="email" placeholder="Email Address" required>
+            <textarea placeholder="Share your thoughts..." required></textarea>
+
+            <button type="submit">Submit Feedback</button>
+
+        </form>
+
+    </div>
+</div>
+
+
+<!-- MODAL -->
+<div class="modal" id="modal">
+    <h2>🎉 Thank You!</h2>
+    <p>Your feedback has been submitted successfully.</p>
+    <button onclick="closeModal()">Close</button>
+</div>
+
+
+<script>
+
+function showModal(){
+    document.getElementById("modal").style.display="block";
+}
+
+function closeModal(){
+    document.getElementById("modal").style.display="none";
+}
+
+</script>
+
+</body>
+</html>
